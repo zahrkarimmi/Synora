@@ -1,0 +1,8 @@
+{
+  "name": "SYNORA 6D",
+  "description": "SYNORA 6D — جهان دیجیتال هوشمند و متاورس شش‌بعدی آموزش، علم داده، هوش مصنوعی و کارآفرینی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
